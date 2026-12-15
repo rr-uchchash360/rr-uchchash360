@@ -21,7 +21,7 @@ $ ./rafiur.sh --status
 
 > booting ........................ done
 > App Store apps ................. 2 live
-> repositories ................... 30+ (most are private)
+> repositories ................... 50+ (most are private)
 > current focus .................. web, TypeScript, developer tools
 > status ......................... open to new quests
 > scroll down to continue_
@@ -90,7 +90,7 @@ past_quests:   iOS developer at Bondstein Technologies
 trophies:      [Pull Shark, Quickdraw, 2 live App Store apps]
 weapons:       [Swift, Flutter, JavaScript, TypeScript, Node.js, Python]
 side_quests:   [browser extensions, map games, developer tools]
-inventory:     30+ repos (most are in the vault)
+inventory:     50+ repos (most are in the vault)
 status:        open to new quests
 ```
 
