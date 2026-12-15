@@ -32,7 +32,7 @@ $ ./rafiur.sh --status
 ## ◆ Choose Your Path
 
 <details>
-<summary><b>▸ I'm a recruiter or hiring manager</b></summary>
+<summary><b> I'm a recruiter or hiring manager</b></summary>
 
 <br/>
 
@@ -48,7 +48,7 @@ $ ./rafiur.sh --status
 </details>
 
 <details>
-<summary><b>▸ I'm a developer who wants to collaborate</b></summary>
+<summary><b> I'm a developer who wants to collaborate</b></summary>
 
 <br/>
 
@@ -64,7 +64,7 @@ Open an issue, send a pull request, or [email me](mailto:connect.rru@gmail.com).
 </details>
 
 <details>
-<summary><b>▸ I'm just curious</b></summary>
+<summary><b> I'm just curious</b></summary>
 
 <br/>
 
@@ -113,8 +113,8 @@ status:        open to new quests
 
 Most of what I build never leaves private repos. A sample of what's inside, without names:
 
-- ▸ Several SwiftUI and Flutter apps, from first experiments to polished builds
-- ▸ Full-stack web apps, scripts, and tools I use every day
+-  Several SwiftUI and Flutter apps, from first experiments to polished builds
+-  Full-stack web apps, scripts, and tools I use every day
 
 **Want a tour?** Solve the puzzle below.
 
@@ -133,10 +133,10 @@ Most of what I build never leaves private repos. A sample of what's inside, with
 
 ## ◆ How I Work
 
-- ▸ **Ship it, then sharpen it.** A working app in someone's hands beats a perfect one on my laptop.
-- ▸ **Privacy by default.** I care about what software does with people's data.
-- ▸ **Build for real users.** The best test of a project is whether someone else installs it.
-- ▸ **Keep learning in public.** New stack, new project, new repo.
+-  **Ship it, then sharpen it.** A working app in someone's hands beats a perfect one on my laptop.
+-  **Privacy by default.** I care about what software does with people's data.
+-  **Build for real users.** The best test of a project is whether someone else installs it.
+-  **Keep learning in public.** New stack, new project, new repo.
 
 ---
 
@@ -177,7 +177,7 @@ Most of what I build never leaves private repos. A sample of what's inside, with
 ## ◆ Decrypt This
 
 <details>
-<summary><b>▸ Click to reveal the encoded message</b></summary>
+<summary><b> Click to reveal the encoded message</b></summary>
 
 <br/>
 
