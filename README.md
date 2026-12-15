@@ -199,8 +199,4 @@ RW1haWwgbWUgd2l0aCB0aGUgc3ViamVjdDogSSBDUkFDS0VEIElUIGFuZCBJIHdpbGwgc2hvdyB5b3Ug
 <a href="https://linkedin.com/in/rr-uchchash360"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://rr-uchchash360.github.io/connect"><img src="https://img.shields.io/badge/Website-24292e?style=for-the-badge&logo=githubpages&logoColor=white" alt="Website" /></a>
 <a href="https://twitter.com/rr_uchchash360"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-
-<br/><br/>
-<sub><i>No cookies were harmed in the making of this profile.</i></sub>
-
 </div>
